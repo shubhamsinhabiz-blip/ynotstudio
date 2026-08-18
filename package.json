@@ -1,0 +1,9 @@
+{
+  "name": "ynotstudio-website",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "googleapis": "^150.0.1",
+    "nodemailer": "^7.0.5"
+  }
+}
